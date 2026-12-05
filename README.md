@@ -11,4 +11,4 @@
 
 ## สมาชิกทีม
 
-- wsarachai
+- wsarachai (ผู้ดูแลโค้ดและ CI)
