@@ -11,4 +11,4 @@
 
 ## สมาชิกทีม
 
-- wsarachaii
+- wsarachaii (ผู้ดูแลเอกสาร)
